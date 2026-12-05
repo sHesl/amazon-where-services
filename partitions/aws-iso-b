@@ -48,6 +48,7 @@ glue
 guardduty
 health
 iam
+identitystore
 kinesis
 kinesisanalytics
 kms

@@ -42,6 +42,7 @@ firehose
 fsx
 glue
 guardduty
+identitystore
 kinesis
 kms
 lakeformation

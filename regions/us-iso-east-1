@@ -52,6 +52,7 @@ glue
 guardduty
 health
 iam
+identitystore
 kafka
 kinesis
 kinesisanalytics

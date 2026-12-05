@@ -13,6 +13,7 @@ fsx
 glue
 guardduty
 health
+identitystore
 kinesisanalytics
 lakeformation
 license-manager
