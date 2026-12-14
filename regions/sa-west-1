@@ -20,6 +20,7 @@ datazone
 directconnect
 dlm
 dms
+drs
 dynamodb
 ebs
 ec2
@@ -33,6 +34,7 @@ elasticmapreduce
 es
 events
 gameliftstreams
+globalaccelerator
 identitystore
 internetmonitor
 kendra-ranking
