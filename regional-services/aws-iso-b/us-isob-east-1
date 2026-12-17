@@ -30,6 +30,7 @@ es
 events
 firehose
 glacier
+guardduty
 kinesis
 kms
 lambda
