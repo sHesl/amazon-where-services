@@ -66,6 +66,7 @@ servicequotas
 sns
 sqs
 ssm
+sso
 states
 storagegateway
 streams.dynamodb
