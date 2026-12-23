@@ -95,6 +95,7 @@ support
 swf
 synthetics
 tagging
+vpc-lattice
 wafv2
 workspaces
 xray

@@ -109,6 +109,7 @@ sms-voice
 sns
 sqs
 ssm
+ssm-quicksetup
 sso
 states
 storagegateway

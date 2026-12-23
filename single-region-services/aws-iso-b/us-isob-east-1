@@ -24,4 +24,5 @@ outposts
 runtime.sagemaker
 snowball
 support
+vpc-lattice
 wafv2

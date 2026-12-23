@@ -126,6 +126,7 @@ snowball
 sns
 sqs
 ssm
+ssm-quicksetup
 ssm-sap
 sso
 states
