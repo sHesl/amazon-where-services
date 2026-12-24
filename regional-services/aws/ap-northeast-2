@@ -35,6 +35,7 @@ cassandra
 cleanrooms
 cloud9
 cloudcontrolapi
+cloudextensions
 cloudformation
 cloudhsmv2
 cloudsearch
@@ -128,7 +129,6 @@ license-manager-linux-subscriptions
 license-manager-user-subscriptions
 lightsail
 logs
-lookoutequipment
 m2
 macie2
 managedblockchain
@@ -164,7 +164,6 @@ pipes
 polly
 portal.sso
 profile
-proton
 qbusiness
 quicksight
 ram

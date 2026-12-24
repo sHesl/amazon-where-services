@@ -38,6 +38,7 @@ cleanrooms
 cloud9
 cloudcontrolapi
 clouddirectory
+cloudextensions
 cloudformation
 cloudhsmv2
 cloudsearch
@@ -142,7 +143,6 @@ license-manager-linux-subscriptions
 license-manager-user-subscriptions
 lightsail
 logs
-lookoutequipment
 m2
 machinelearning
 macie2
@@ -179,7 +179,6 @@ pinpoint
 pipes
 polly
 portal.sso
-proton
 qbusiness
 query.timestream
 quicksight

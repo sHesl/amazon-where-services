@@ -22,6 +22,7 @@ batch
 bedrock
 cassandra
 cloudcontrolapi
+cloudextensions
 cloudformation
 cloudhsmv2
 cloudtrail

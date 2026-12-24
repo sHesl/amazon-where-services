@@ -36,6 +36,7 @@ cassandra
 cloud9
 cloudcontrolapi
 clouddirectory
+cloudextensions
 cloudformation
 cloudhsmv2
 cloudtrail
@@ -151,7 +152,6 @@ pipes
 polly
 portal.sso
 profile
-proton
 qbusiness
 quicksight
 ram

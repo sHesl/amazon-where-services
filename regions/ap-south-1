@@ -35,6 +35,7 @@ bedrock
 cassandra
 cloud9
 cloudcontrolapi
+cloudextensions
 cloudformation
 cloudhsmv2
 cloudtrail

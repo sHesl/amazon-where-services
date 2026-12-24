@@ -36,6 +36,7 @@ cleanrooms
 cloud9
 cloudcontrolapi
 clouddirectory
+cloudextensions
 cloudformation
 cloudhsmv2
 cloudtrail
@@ -158,7 +159,6 @@ pinpoint
 pipes
 polly
 portal.sso
-proton
 qbusiness
 query.timestream
 quicksight
