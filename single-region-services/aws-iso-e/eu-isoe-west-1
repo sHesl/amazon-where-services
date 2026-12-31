@@ -38,6 +38,7 @@ events
 firehose
 glue
 guardduty
+identitystore
 kinesis
 lakeformation
 lambda

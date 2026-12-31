@@ -41,6 +41,7 @@ firehose
 glue
 guardduty
 health
+identitystore
 kinesis
 kms
 lakeformation
